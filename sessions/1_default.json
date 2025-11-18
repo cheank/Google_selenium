@@ -1,14 +1,64 @@
 {
   "cookies": [
     {
-      "domain": "www.kuaishou.com",
-      "expiry": 1764038428,
+      "domain": ".kuaishou.com",
+      "expiry": 1766040498,
       "httpOnly": false,
-      "name": "kuaishou.server.webday7_ph",
+      "name": "kwfv1",
       "path": "/",
       "sameSite": "Lax",
       "secure": false,
-      "value": "9f189bf2d327f4b31fa7dd15bb23e5744ab5"
+      "value": "PnGU+9+Y8008S+nH0U+0mjPf8fP08f+98f+nLlwnrIP9+fP/PMG/zD+9PIG/SY8ez0w/LEwerFwnQYG/Wh+nP9weHlw/LF+BQ0w/rU+BHl+BpjG/Y0G/zjweW7w/WMGfcUGnQD8fb0+0ql+ecE+ebYw/Sj8BQSG/HlPeZI+AGh+/P="
+    },
+    {
+      "domain": ".kuaishou.com",
+      "expiry": 1763448858,
+      "httpOnly": false,
+      "name": "kwssectoken",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "P2ZYGl9lSpzcia5rSG8RZCfXBBkU+XD55aMSmJ8gHzCiVTWizGiZMnVKb0p1s/Q4MlPSqzHnTqLz3sKQeB1K2Q=="
+    },
+    {
+      "domain": ".www.kuaishou.com",
+      "expiry": 1794984498,
+      "httpOnly": true,
+      "name": "kpf",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "PC_WEB"
+    },
+    {
+      "domain": ".www.kuaishou.com",
+      "expiry": 1794984498,
+      "httpOnly": true,
+      "name": "kpn",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "KUAISHOU_VISION"
+    },
+    {
+      "domain": ".kuaishou.com",
+      "expiry": 1797993606,
+      "httpOnly": false,
+      "name": "didv",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": true,
+      "value": "1763433603000"
+    },
+    {
+      "domain": ".kuaishou.com",
+      "expiry": 1794984498,
+      "httpOnly": false,
+      "name": "did",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "web_91c8ebe5166290a9ec68ab37faac1a27"
     },
     {
       "domain": ".kuaishou.com",
@@ -21,87 +71,55 @@
       "value": "381744946"
     },
     {
-      "domain": ".kuaishou.com",
-      "expiry": 1766025573,
+      "domain": ".www.kuaishou.com",
       "httpOnly": false,
-      "name": "kwfv1",
+      "name": "ktrace-context",
       "path": "/",
       "sameSite": "Lax",
-      "secure": false,
-      "value": "PnGU+9+Y8008S+nH0U+0mjPf8fP08f+98f+nLlwnrIP9Ph8fPAPnLA8fGh80D9G0P7+0Dl80pY+0cM+nPAP/rlweLAwnzj+BQjPeGl+eq9Gnc9PecUGAL98nLA8Bp0GnQSwncl+9HUPnbfG/bjGnQfPeGMG0WMPfcMGnc9w/DhG0r="
+      "secure": true,
+      "value": "1|MS44Nzg0NzI0NTc4Nzk2ODY5LjU2Mjg5NDg4LjE3NjM0NDc4MTcxMTYuMzk0MjQzNjc=|MS44Nzg0NzI0NTc4Nzk2ODY5LjY2MTQ2Njk1LjE3NjM0NDc4MTcxMTYuMzk0MjQzNjg=|0|webservice-user-growth-node|webservice|true|src-Js"
     },
     {
       "domain": ".www.kuaishou.com",
-      "expiry": 1794969572,
-      "httpOnly": true,
-      "name": "kpf",
-      "path": "/",
-      "sameSite": "Lax",
-      "secure": false,
-      "value": "PC_WEB"
-    },
-    {
-      "domain": ".kuaishou.com",
-      "expiry": 1797993606,
+      "expiry": 1764038428,
       "httpOnly": false,
-      "name": "didv",
+      "name": "kuaishou.server.webday7_ph",
       "path": "/",
       "sameSite": "Lax",
-      "secure": false,
-      "value": "1763433603000"
+      "secure": true,
+      "value": "9f189bf2d327f4b31fa7dd15bb23e5744ab5"
     },
     {
-      "domain": ".www.kuaishou.com",
-      "expiry": 1794969572,
-      "httpOnly": true,
-      "name": "kpn",
-      "path": "/",
-      "sameSite": "Lax",
-      "secure": false,
-      "value": "KUAISHOU_VISION"
-    },
-    {
-      "domain": ".kuaishou.com",
-      "expiry": 1797993606,
+      "domain": "www.kuaishou.com",
       "httpOnly": false,
-      "name": "did",
+      "name": "ktrace-context",
       "path": "/",
       "sameSite": "Lax",
       "secure": false,
-      "value": "web_91c8ebe5166290a9ec68ab37faac1a27"
-    },
-    {
-      "domain": ".www.kuaishou.com",
-      "expiry": 1794969572,
-      "httpOnly": true,
-      "name": "clientid",
-      "path": "/",
-      "sameSite": "Lax",
-      "secure": false,
-      "value": "3"
+      "value": "1|MS44Nzg0NzI0NTc4Nzk2ODY5Ljk2MzM4MTkyLjE3NjM0NDg0OTQxMDYuMzk0ODEwMzk=|MS44Nzg0NzI0NTc4Nzk2ODY5LjExMzg3ODMyLjE3NjM0NDg0OTQxMDYuMzk0ODEwNDA=|0|webservice-user-growth-node|webservice|true|src-Js"
     },
     {
       "domain": ".kuaishou.com",
-      "expiry": 1763433933,
+      "expiry": 1766040498,
+      "httpOnly": false,
+      "name": "kwpsecproductname",
+      "path": "/",
+      "sameSite": "Lax",
+      "secure": false,
+      "value": "kuaishou-vision"
+    },
+    {
+      "domain": ".kuaishou.com",
+      "expiry": 1763448858,
       "httpOnly": false,
       "name": "kwscode",
       "path": "/",
       "sameSite": "Lax",
       "secure": false,
-      "value": "10051eaba4b351a85f5e7cd1a7a8d2e4d12be582296db3cd133b7afa2c78e711"
+      "value": "e24d64051f3cf99e525e2dfbaf92ce4023639a2c92e21bfb1e3b2bd02442fbb5"
     },
     {
-      "domain": ".kuaishou.com",
-      "expiry": 1763433933,
-      "httpOnly": false,
-      "name": "kwssectoken",
-      "path": "/",
-      "sameSite": "Lax",
-      "secure": false,
-      "value": "0eMyJADA7xQi0QXDuL1hhMED6s3T8ynXXvHZsQnRzSlyNOTxafo0XQu00PWIdxWnmb8PIB7lRqo1rO1vE+oDcA=="
-    },
-    {
-      "domain": "www.kuaishou.com",
+      "domain": ".www.kuaishou.com",
       "expiry": 1764038428,
       "httpOnly": true,
       "name": "kuaishou.server.webday7_st",
@@ -111,41 +129,34 @@
       "value": "ChprdWFpc2hvdS5zZXJ2ZXIud2ViZGF5Ny5zdBKwASYwIrNcZEo8EZKZDTcnXG4iYVxljLzwMsyJ18hfnbVo2xXx4bDAlERYD8tdrNBF42NzY6MQv92uAIBsUUN3Tu2-wsRoaSd8D8dx3_VRWrxj8egDPeWZDnaBZKgHT5Vy3jNwK41GfLXqup3arm1eK_zylYAYXDZB5jdJ_hJqeJMCiynLW8fApnTMYNtIEpZz6jjbZuuB0Iy5C15xTGpAaL1NWos7i-4E8b3GTL8JAgRiGhKsZVEEVWJxi-vg2ySYmujfI1ciICSNyhQVWqddpt9XkjFu4cBT3vvPRIr52cr-aXhI1i9UKAUwAQ"
     },
     {
-      "domain": ".kuaishou.com",
-      "expiry": 1766025573,
-      "httpOnly": false,
-      "name": "kwpsecproductname",
+      "domain": ".www.kuaishou.com",
+      "expiry": 1794984498,
+      "httpOnly": true,
+      "name": "clientid",
       "path": "/",
       "sameSite": "Lax",
       "secure": false,
-      "value": "kuaishou-vision"
-    },
-    {
-      "domain": "www.kuaishou.com",
-      "httpOnly": false,
-      "name": "ktrace-context",
-      "path": "/",
-      "sameSite": "Lax",
-      "secure": false,
-      "value": "1|MS44Nzg0NzI0NTc4Nzk2ODY5LjQ4NTIyNjI2LjE3NjM0MzM1Njk2ODguMzgxNDAwNjY=|MS44Nzg0NzI0NTc4Nzk2ODY5Ljc3MTU2ODE5LjE3NjM0MzM1Njk2ODguMzgxNDAwNjc=|0|webservice-user-growth-node|webservice|true|src-Js"
+      "value": "3"
     }
   ],
   "localStorage": {
-    "LOAD_DEVICE_INCREASE_ID": "3",
-    "OTHER_DEVICE_INCREASE_ID": "34",
-    "WEBLOGGER_CHANNEL_SEQ_ID_NORMAL": "56",
-    "WEBLOGGER_CUSTOM_INCREAMENT_ID_KEY": "17",
-    "WEBLOGGER_INCREAMENT_ID_KEY": "56",
+    "LOAD_DEVICE_INCREASE_ID": "12",
+    "OTHER_DEVICE_INCREASE_ID": "198",
+    "WEBLOGGER_CHANNEL_SEQ_ID_NORMAL": "133",
+    "WEBLOGGER_CUSTOM_INCREAMENT_ID_KEY": "48",
+    "WEBLOGGER_INCREAMENT_ID_KEY": "133",
     "WEBLOGGER_V2_SEQ_ID_clickEvent": "29",
-    "WEBLOGGER_V2_SEQ_ID_showEvent": "27",
+    "WEBLOGGER_V2_SEQ_ID_showEvent": "103",
+    "WEBLOGGER_V2_SEQ_ID_taskEvent": "1",
     "alg": "test",
     "eid": "3x3eynpfttz77d4",
-    "kwai-kernel-id": "{\"value\":2,\"time\":1763433575545}",
-    "kwfcv1": "1",
-    "kwfv1": "PnGU+9+Y8008S+nH0U+0mjPf8fP08f+98f+nLlwnrIP9Ph8fPAPnLA8fGh80D9G0P7+0Dl80pY+0cM+nPAP/rlweLAwnzj+BQjPeGl+eq9Gnc9PecUGAL98nLA8Bp0GnQSwncl+9HUPnbfG/bjGnQfPeGMG0WMPfcMGnc9w/DhG0r=",
+    "kwai-kernel-id": "{\"value\":14,\"time\":1763448525512}",
+    "kwfcv1": "4",
+    "kwfv1": "PnGU+9+Y8008S+nH0U+0mjPf8fP08f+98f+nLlwnrIP9+fP/PMG/zD+9PIG/SY8ez0w/LEwerFwnQYG/Wh+nP9weHlw/LF+BQ0w/rU+BHl+BpjG/Y0G/zjweW7w/WMGfcUGnQD8fb0+0ql+ecE+ebYw/Sj8BQSG/HlPeZI+AGh+/P=",
+    "reco-stay-duration-W": "867",
     "userId": "381744946"
   },
   "browser_id": 1,
   "browser_name": "default",
-  "saved_at": 1763433640.4236305
+  "saved_at": 1763448528.933489
 }
